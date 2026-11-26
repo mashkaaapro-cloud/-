@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Территория без буллинга</title>
+    <meta name="description" content="Интерактивный веб-ресурс по профилактике буллинга среди молодёжи.">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-mark">N</span>
+                <span class="logo-text">NoBully</span>
+            </div>
+            <nav class="nav" id="nav">
+                <a href="#about">О проблеме</a>
+                <a href="#types">Виды</a>
+                <a href="#quiz">Тест</a>
+                <a href="#checklist">Чек-лист</a>
+                <a href="#help">Помощь</a>
+                <a href="#chat">Помощник</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Сменить тему">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-inner">
+                    <div class="hero-content">
+                        <span class="hero-tag">Социальный проект 2026</span>
+                        <h1>Территория<br>без буллинга</h1>
+                        <p class="hero-desc">Каждый третий подросток сталкивается с травлей. Здесь ты найдёшь информацию, поддержку и конкретные действия для защиты себя и близких.</p>
+                        <div class="hero-actions">
+                            <a href="#quiz" class="btn btn-primary">Пройти тест</a>
+                            <a href="#help" class="btn btn-ghost">Получить помощь</a>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <img src="img/im1.jpg" alt="Поддержка" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="section-num">01</span>
+                        <h2 class="section-title">Что такое буллинг</h2>
+                        <p class="about-text">Буллинг — это систематическое агрессивное поведение одного человека или группы по отношению к другому. Это не просто конфликт или ссора, а целенаправленная травля, которая повторяется регулярно и вызывает у жертвы чувство беспомощности.</p>
+                        <p class="about-text">Травля может происходить в школе, во дворе, в интернете и даже в семье. Важно понимать: буллинг — это не норма, и с ним можно и нужно бороться.</p>
+                        <div class="about-stats">
+                            <div class="about-stat">
+                                <div class="about-stat-num">43%</div>
+                                <div class="about-stat-label">подростков сталкивались с травлей</div>
+                            </div>
+                            <div class="about-stat">
+                                <div class="about-stat-num">70%</div>
+                                <div class="about-stat-label">случаев — кибербуллинг</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <img src="img/im2.jpg" alt="О проблеме" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-num">02</span>
+                    <h2 class="section-title">Масштаб проблемы</h2>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-number" data-target="43">0</span><span class="stat-suffix">%</span></div>
+                        <p class="stat-label">подростков сталкивались с буллингом хотя бы раз в жизни</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-number" data-target="70">0</span><span class="stat-suffix">%</span></div>
+                        <p class="stat-label">случаев травли происходят в интернете и социальных сетях</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-number" data-target="85">0</span><span class="stat-suffix">%</span></div>
+                        <p class="stat-label">проблем решаются при своевременном обращении за помощью</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span class="stat-number" data-target="60">0</span><span class="stat-suffix">%</span></div>
+                        <p class="stat-label">жертв буллинга испытывают тревожность и депрессию</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="types" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-num">03</span>
+                    <h2 class="section-title">Виды буллинга</h2>
+                </div>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-num">01</div>
+                        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <h3>Вербальный</h3>
+                        <p>Оскорбления, насмешки, прозвища, угрозы, распространение слухов и сплетен. Слова могут ранить глубже, чем физические действия.</p>
+                        <button class="card-btn" onclick="openModal('verbal')">Подробнее</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-num">02</div>
+                        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                        </svg>
+                        <h3>Физический</h3>
+                        <p>Удары, толчки, пинки, порча или кража личных вещей. Это прямое нарушение закона и прав человека.</p>
+                        <button class="card-btn" onclick="openModal('physical')">Подробнее</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-num">03</div>
+                        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </svg>
+                        <h3>Кибербуллинг</h3>
+                        <p>Травля в социальных сетях, мессенджерах, онлайн-играх. Оскорбления, слив личных фото, анонимные угрозы круглосуточно.</p>
+                        <button class="card-btn" onclick="openModal('cyber')">Подробнее</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-num">04</div>
+                        <svg class="card-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                        <h3>Социальный</h3>
+                        <p>Изоляция, игнорирование, бойкот, намеренное исключение из группы. Тихая, но разрушительная форма травли.</p>
+                        <button class="card-btn" onclick="openModal('social')">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-num">04</span>
+                    <h2 class="section-title">Проверь себя</h2>
+                </div>
+                <div class="quiz-wrap">
+                    <div class="quiz-head">
+                        <span>Вопрос <span id="q-current">1</span> из <span id="q-total">5</span></span>
+                        <span>Счёт: <span id="q-score">0</span></span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+                    <div id="quiz-box">
+                        <h3 id="question-text" class="question-text"></h3>
+                        <div id="options-box" class="options-box"></div>
+                    </div>
+                    <div id="result-box" class="result-box hidden">
+                        <div class="result-icon" id="result-icon"></div>
+                        <h3 id="result-title"></h3>
+                        <p id="result-desc"></p>
+                        <button id="restart-btn" class="btn btn-primary">Пройти ещё раз</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="checklist" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-num">05</span>
+                    <h2 class="section-title">Чек-лист безопасности</h2>
+                </div>
+                <div class="checklist-wrap">
+                    <div class="checklist-head">
+                        <span>Прогресс</span>
+                        <strong><span id="checked-count">0</span> / <span id="total-count">0</span></strong>
+                    </div>
+                    <div class="progress-bar-thin"><div class="progress-fill-thin" id="checklist-progress"></div></div>
+                    <ul class="checklist" id="checklist-items"></ul>
+                    <button class="btn btn-ghost btn-small" onclick="resetChecklist()">Сбросить</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="help" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-num">06</span>
+                    <h2 class="section-title">План действий</h2>
+                </div>
+                <div class="help-grid">
+                    <div class="help-visual">
+                        <img src="img/im2.jpg" alt="Поддержка" loading="lazy">
+                    </div>
+                    <div class="help-content">
+                        <p class="help-intro">Выберите вашу ситуацию, чтобы получить конкретный план действий и рекомендации.</p>
+                        <div class="help-buttons">
+                            <button class="help-btn" data-scenario="victim">Я жертва травли</button>
+                            <button class="help-btn" data-scenario="witness">Я свидетель</button>
+                            <button class="help-btn" data-scenario="parent">Я родитель</button>
+                            <button class="help-btn" data-scenario="teacher">Я педагог</button>
+                        </div>
+                        <div id="support-result" class="help-result hidden">
+                            <h3 id="support-title"></h3>
+                            <p id="support-text"></p>
+                            <a href="tel:88002000122" class="btn btn-primary">8-800-2000-122</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="chat" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-num">07</span>
+                    <h2 class="section-title">Виртуальный помощник</h2>
+                </div>
+                <div class="chat-wrap">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="chat-msg bot">
+                            <div class="chat-bubble">Здравствуйте. Я помогу разобраться в ситуации с буллингом. Выберите тему или задайте вопрос.</div>
+                        </div>
+                    </div>
+                    <div class="chat-suggestions">
+                        <button class="suggestion" data-q="распознать">Как распознать</button>
+                        <button class="suggestion" data-q="обратиться">Куда обратиться</button>
+                        <button class="suggestion" data-q="защитить">Как защититься</button>
+                        <button class="suggestion" data-q="закон">Что говорит закон</button>
+                    </div>
+                    <form class="chat-form" id="chat-form">
+                        <input type="text" id="chat-input" placeholder="Ваш вопрос..." autocomplete="off" required>
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-num">08</span>
+                    <h2 class="section-title">Обратная связь</h2>
+                </div>
+                <div class="form-wrap">
+                    <form id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="user-name">Имя</label>
+                                <input type="text" id="user-name" placeholder="Ваше имя" required>
+                                <small class="error-msg" id="name-error">Минимум 2 символа</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="user-email">Email</label>
+                                <input type="email" id="user-email" placeholder="example@mail.com" required>
+                                <small class="error-msg" id="email-error">Некорректный email</small>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="user-message">Сообщение</label>
+                            <textarea id="user-message" placeholder="Ваше сообщение..." rows="4" required></textarea>
+                            <small class="error-msg" id="message-error">Минимум 5 символов</small>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="privacy-consent" required>
+                            <label for="privacy-consent">Согласие на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 16px;">
+                        <span class="logo-mark">N</span>
+                        <span class="logo-text">NoBully</span>
+                    </div>
+                    <p>Социальный проект по профилактике буллинга среди молодёжи. Мы помогаем распознать травлю и найти пути решения.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Разделы</h4>
+                    <a href="#about">О проблеме</a>
+                    <a href="#types">Виды буллинга</a>
+                    <a href="#quiz">Тест</a>
+                    <a href="#help">Помощь</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <a href="tel:88002000122">8-800-2000-122</a>
+                    <a href="mailto:help@nobully.zone">help@nobully.zone</a>
+                    <a href="#" onclick="showPrivacy(); return false;">Политика конфиденциальности</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2026 NoBully. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-content" id="modal-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
